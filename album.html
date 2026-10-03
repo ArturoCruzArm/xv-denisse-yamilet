@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=2">
-<link rel="stylesheet" href="css/album.css?v=2">
+<link rel="stylesheet" href="css/album.css?v=3">
 <script>
     /* Con ?filtro=… la página es SOLO álbum: sin herramientas ni ayuda.
        Sin ?filtro se muestran las herramientas y los filtros normales. */
@@ -66,7 +66,10 @@
     <button class="lb-btn" id="lbPrev"   aria-label="Anterior">&#10094;</button>
     <button class="lb-btn" id="lbNext"   aria-label="Siguiente">&#10095;</button>
     <img id="lbImagen" src="" alt="">
-    <button class="lb-btn" id="lbDescargar">⬇ Descargar</button>
+    <div class="lb-acciones">
+        <a class="lb-btn" id="lbElegir" href="selector.html">✨ Elegir esta foto</a>
+        <button class="lb-btn" id="lbDescargar">⬇ Descargar</button>
+    </div>
 </div>
 
 <footer class="footer">
@@ -77,7 +80,7 @@
 <script src="js/config.js?v=2"></script>
 <script src="js/photos-498.js?v=3"></script>
 <script src="js/supabase-api.js?v=2"></script>
-<script src="js/album.js?v=2"></script>
+<script src="js/album.js?v=3"></script>
 <script src="js/ayuda.js?v=2"></script>
 <script src="js/visitas.js?v=2"></script>
 <script src="js/foro7-footer.js?v=2"></script>

@@ -1,7 +1,7 @@
 /* Service Worker — XV Años Denisse Yamilet Gómez Gutiérrez
    Shell: red primero con respaldo en caché.
    Imágenes: caché primero (las fotos no cambian). */
-const CACHE_SHELL  = 'denisse-shell-v2';
+const CACHE_SHELL  = 'denisse-shell-v3';
 const CACHE_IMAGES = 'denisse-images-v1';
 
 const SHELL = [
