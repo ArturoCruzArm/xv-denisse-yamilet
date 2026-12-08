@@ -714,7 +714,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Sincronización periódica entre dispositivos
-    setInterval(() => { if (!modalOpen && sbDisponible) cargar(true); }, 30000);
+    setInterval(() => { if (document.hidden) return; if (!modalOpen && sbDisponible) cargar(true); }, 120000); // Disk IO: antes 20-30 s
 });
 
 window.addEventListener('scroll', () => {
